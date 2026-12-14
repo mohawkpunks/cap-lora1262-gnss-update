@@ -3,3 +3,4 @@
 *.bin binary
 licenses/* -text
 official/*.txt text eol=crlf
+*.png binary
