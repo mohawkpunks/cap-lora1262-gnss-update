@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.bin binary
+licenses/* -text
+official/*.txt text eol=crlf

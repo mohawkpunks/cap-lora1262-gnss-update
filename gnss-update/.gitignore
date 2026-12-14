@@ -1,0 +1,13 @@
+# 個人情報・鍵を含むので公開しない
+backup/
+logs/
+state.json
+# M5Stack の配布物は再配布しない
+downloads/
+official/*
+!official/ここに入れるもの.txt
+GnssToolKit3*/
+*.ubf
+# 作業用
+.venv/
+__pycache__/

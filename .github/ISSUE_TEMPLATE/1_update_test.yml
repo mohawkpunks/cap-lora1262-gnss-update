@@ -1,0 +1,43 @@
+name: 更新のテストに参加する
+description: GNSS を V6.3.8.0 に更新するテスト。始める前に送ってください
+title: "[更新] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **始めるのは、作者の返事を待ってからにしていただけると助かります。**なるべく早くお返事しますが、遅れてしまうことがあるかもしれません。ご了承ください。 結果は、この Issue に続けて書いてください。
+        `logs/`（位置が入る）と `backup/`（パスワードや鍵が入ることがある）は**絶対に載せないでください**。
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: 確認
+      options:
+        - label: GNSS が動かなくなり、直せないかもしれないことを受け入れます
+          required: true
+        - label: Cap LoRa-1262 が公式の更新ガイドの対象に載っていないことを理解しました
+          required: true
+        - label: 更新キットの説明を最後まで読みました
+          required: true
+  - type: input
+    id: gnss
+    attributes:
+      label: 今の GNSS の版（アプリの Tab キーの画面）
+      placeholder: "V6.3.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: PC（更新は Windows だけ。仮想マシンは不可）
+      options: ["Windows 11", "Windows 10"]
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: 普段使っているアプリ
+      placeholder: "M5Launcher"
+  - type: textarea
+    id: notes
+    attributes:
+      label: 質問や心配なこと

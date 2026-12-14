@@ -1,0 +1,8 @@
+firmware/.pio/
+dist/
+.venv/
+sim/build/
+sim/shots/
+test/build/
+__pycache__/
+sim/SDL2/

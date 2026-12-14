@@ -1,0 +1,35 @@
+name: みちびきアプリのテスト結果
+description: QZSS.bin を使ってみた結果（GNSS は書き換えません）
+title: "[アプリ] "
+body:
+  - type: markdown
+    attributes:
+      value: "**位置の分かる写真や個人情報は載せないでください。** 分からない項目は空欄で構いません。"
+  - type: input
+    id: gnss
+    attributes:
+      label: GNSS の版（Tab キーの画面）
+      placeholder: "V6.3.8.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: received
+    attributes:
+      label: 災危通報は届きましたか
+      options: ["届いた", "届かなかった", "GNSS の更新が必要と出た（見本だけ試した）", "アプリが起動しなかった"]
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: 置いた場所と時間（地名は書かないでください）
+      placeholder: "屋外、30 分"
+  - type: input
+    id: power
+    attributes:
+      label: 電源
+      placeholder: "電池だけで 2 時間 / USB 給電"
+  - type: textarea
+    id: notes
+    attributes:
+      label: 気づいたこと（届いた知らせの種類、文字の欠け、止まったなど）
