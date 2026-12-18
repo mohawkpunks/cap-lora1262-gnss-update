@@ -11,14 +11,14 @@
 
 ---
 
-> **English summary:** How to update the AT6668 GNSS module in an M5Stack **Cap LoRa-1262** to **V6.3.8.0** using the Cardputer ADV itself as the USB-UART bridge (no USB-TTL adapter needed). V6.3.8.0 can output QZSS L1S disaster reports (`$QZQSM`). A standalone receiver app for the Cardputer ADV is also included. The Cap LoRa-1262 is **not** listed in M5Stack's official update guide, the update has been confirmed on **one unit only**, and a failed update may not be recoverable. Windows is required, because the official update tool runs only on Windows. **Testers wanted.** Documents and tools are in Japanese.
+> **English summary:** M5Stack's official AT6668 update guide does not list the **Cap LoRa-1262** and assumes a USB-TTL adapter wired to the module. This kit updates the Cap's AT6668 GNSS to **V6.3.8.0** using the Cardputer ADV itself as the USB-UART bridge, with the Cap attached. V6.3.8.0 can output QZSS L1S disaster reports (`$QZQSM`). A standalone receiver app for the Cardputer ADV is also included. The Cap LoRa-1262 is **not** listed in M5Stack's official update guide, the update has been confirmed on **one unit only**, and a failed update may not be recoverable. Windows is required, because the official update tool runs only on Windows. **Testers wanted.** Documents and tools are in Japanese.
 
 M5Stack の Cap LoRa-1262 に入っている GNSS（AT6668）を **V6.3.8.0** に更新する方法と道具です。
-更新すると、みちびき（日本の測位衛星）が流している防災の知らせ「**災危通報**」を受信できるようになります。
+M5Stack の公式の更新ガイドは、GNSS の端子に変換器（USB-TTL）をつなぐ方法で、Cap LoRa-1262 は対象機器に載っていません。このキットでは **Cardputer ADV を変換器の代わり**にして、Cap を付けたまま更新します。
+更新すると、みちびき（日本の測位衛星）が流している防災の知らせ「**災危通報**」を受信できるようになります。受信できれば、更新が効いている確かな証拠にもなります。
 
-- **特別な変換器（USB-TTL など）は要りません。** Cardputer ADV がその代わりをします
 - 更新の前に Cardputer 本体のバックアップを取り、通信リハーサルを行います。不合格なら先に進めません
-- 更新のあとは、Cardputer だけで災危通報を受信して日本語で読める「[みちびきアプリ](APP.md)」を使えます
+- 「[みちびきアプリ](APP.md)」で、更新が必要かを調べ、更新後は災危通報を Cardputer だけで日本語で読めます
 
 ## ⚠️ 重要事項（必ずお読みください）
 
